@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SirMad System · Sistem untuk perniagaan anda</title>
+<meta name="description" content="Sistem untuk perniagaan kecil dan sederhana di Malaysia, dibina ikut cara anda bekerja. Cuba demo dan order.">
+<meta property="og:title" content="SirMad System">
+<meta property="og:description" content="Sistem untuk perniagaan anda. Dibina ikut cara anda bekerja. Cuba demo dulu.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#EAF2FF">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%231D1D1F%22/%3E%3Ctext x=%2232%22 y=%2244%22 font-family=%22Arial%22 font-size=%2236%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3ES%3C/text%3E%3Ccircle cx=%2248%22 cy=%2216%22 r=%225%22 fill=%22%230A84FF%22/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; background: #EAF2FF; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  .muat { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font: 600 15px -apple-system, "Segoe UI", Roboto, sans-serif; color: #6E6E73; transition: opacity .4s; }
+  .muat i { width: 22px; height: 22px; border-radius: 50%; border: 3px solid #C9D9F2; border-top-color: #0071E3; margin-right: 10px; animation: p .8s linear infinite; }
+  @keyframes p { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<div class="muat" id="muat"><i></i>Memuatkan…</div>
+<iframe id="web" title="SirMad System" allow="clipboard-write; fullscreen"></iframe>
+<script>
+  // Link website Apps Script (deploy awam). Tukar di sini jika link berubah.
+  var WEB = 'https://script.google.com/macros/s/AKfycbyI91uSv9oKRnPGqhG5SjbfwMoEpB-K3RatW5l1Z8YShvbihUJ5K1OFuzZuXlifQyLf/exec';
+  var f = document.getElementById('web');
+  f.onload = function () { var m = document.getElementById('muat'); m.style.opacity = 0; setTimeout(function () { m.remove(); }, 400); };
+  // Bawa ?dari= dan ?abaikan= ke website
+  f.src = WEB + location.search;
+</script>
+</body>
+</html>

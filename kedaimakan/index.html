@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kedai · SirMad System</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F5F5F7">
+<style>
+  html, body { margin: 0; height: 100%; background: #F5F5F7; }
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  .muat { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font: 600 15px -apple-system, "Segoe UI", Roboto, sans-serif; color: #6E6E73; transition: opacity .4s; }
+  .muat i { width: 22px; height: 22px; border-radius: 50%; border: 3px solid #D2D2D7; border-top-color: #0071E3; margin-right: 10px; animation: p .8s linear infinite; }
+  @keyframes p { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<div class="muat" id="muat"><i></i>Memuatkan…</div>
+<iframe id="web" title="Kedai" allow="clipboard-write; fullscreen; camera"></iframe>
+<script>
+  // Link Web app sistem kedai ini (Deploy → Urus deployment). Tampal di antara tanda petik.
+  var WEB = 'https://script.google.com/macros/s/AKfycbwvkwxdkjyP0gYTrnp3ki2WqnY3UIIizwLByL22dNkxM2LbLWjzn3VTRuwAp13zTM8s/exec';
+  var f = document.getElementById('web');
+  f.onload = function () { var m = document.getElementById('muat'); m.style.opacity = 0; setTimeout(function () { m.remove(); }, 400); };
+  // Bawa ?p= (kaunter, resit, status) ke sistem
+  f.src = WEB + location.search;
+</script>
+</body>
+</html>
